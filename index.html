@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="SUDO – Berlin-based techno DJ and producer duo. Drumcode, Beatport #1, resident at KitKat Club and Der Weiße Hase. Electronic press kit."><title>SUDO – Electronic Press Kit</title>
 <style>
-:root{--bg:#0a0a0b;--surface:#131315;--line:#26262a;--text:#ecebe8;--muted:#8c8b88;--accent:#d7ff3a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0b;--surface:#131315;--line:#26262a;--text:#ecebe8;--muted:#8c8b88;--accent:#d7ff3a}}
-:root[data-theme="dark"]{--bg:#0a0a0b;--surface:#131315;--line:#26262a;--text:#ecebe8;--muted:#8c8b88;--accent:#d7ff3a}
+:root{--bg:#0a0a0b;--surface:#131315;--line:#26262a;--text:#ecebe8;--muted:#b4b3ae;--accent:#d7ff3a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0b;--surface:#131315;--line:#26262a;--text:#ecebe8;--muted:#b4b3ae;--accent:#d7ff3a}}
+:root[data-theme="dark"]{--bg:#0a0a0b;--surface:#131315;--line:#26262a;--text:#ecebe8;--muted:#b4b3ae;--accent:#d7ff3a}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -86,6 +86,18 @@ footer .row a{color:var(--text);border-bottom:1px solid var(--accent)}
 .hero{min-height:64vh}
 .vid video{object-fit:contain}
 .portrait{aspect-ratio:3/4}
+
+h2{font-size:clamp(26px,4.6vw,42px);font-weight:800;letter-spacing:.06em;color:var(--text);margin:0 0 30px;gap:18px}
+h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--accent)}
+.social{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 0}
+.social a{padding:10px 18px;border:1px solid #55555a;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.social a:hover{border-color:var(--accent);color:var(--accent)}
+.bk{margin:18px 0 0;font-size:14px;letter-spacing:.1em;color:var(--muted)}
+.bk a{color:var(--text);border-bottom:1px solid var(--accent)}
+.grid3.rel{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.stat b{font-size:clamp(20px,2.4vw,26px)}
+.stat span{font-size:13px;color:#d6d5d0;letter-spacing:.14em}
+.cap small,.rel p{font-size:12px}
 </style>
 </head>
 <body>
@@ -98,8 +110,10 @@ footer .row a{color:var(--text);border-bottom:1px solid var(--accent)}
     <div class="hero-in">
       <p class="eyebrow">Berlin · Techno DJ &amp; Producer Duo</p>
       <h1>Sudo</h1>
+      <div class="social"><a href="https://www.instagram.com/sudolive/" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/intl-ja/artist/4bcymNfS8BzQ8XiwkdqCDb" target="_blank" rel="noopener">Spotify</a><a href="https://soundcloud.com/sudoofficial77" target="_blank" rel="noopener">SoundCloud</a></div>
       <p class="tag">Driving rhythms. Raw underground energy. Melodic depth.</p>
-      <div class="btns"><a class="btn pri" href="#booking">Book SUDO</a><a class="btn" href="#assets">Press Assets</a></div>
+      <div class="btns"><a class="btn pri js-mail" href="#booking">Book SUDO</a><a class="btn" href="#assets">Press Assets</a></div>
+      <p class="bk">Booking · <a class="js-mail js-mail-text" href="#booking">Email</a></p>
     </div>
   </header>
   <div class="stats">
@@ -130,7 +144,7 @@ footer .row a{color:var(--text);border-bottom:1px solid var(--accent)}
   </section>
   <section id="releases">
     <h2>Selected Releases</h2>
-    <div class="grid3 rel"><div><a class="cover" href="https://www.beatport.com/track/converge/30725889" target="_blank" rel="noopener" style="background:url(images/release1.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Converge EP</a><h3>Converge EP</h3><p>Drumcode LTD · October 2026 · 2 tracks</p><a href="https://www.beatport.com/track/converge/30725889" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/we-are-free/20740894" target="_blank" rel="noopener" style="background:url(images/release2.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">We Are Free</a><h3>We Are Free</h3><p>Drumcode · 2025 · 4 tracks</p><a href="https://www.beatport.com/track/we-are-free/20740894" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/real-world/19103949" target="_blank" rel="noopener" style="background:url(images/release3.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Real World</a><h3>Real World</h3><p>Drumcode · 2024 · 3 tracks</p><a href="https://www.beatport.com/track/real-world/19103949" target="_blank" rel="noopener">Buy on Beatport</a></div></div>
+    <div class="grid3 rel"><div><a class="cover" href="https://www.beatport.com/release/converge/7495228" target="_blank" rel="noopener" style="background:url(images/release1.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Converge EP</a><h3>Converge EP</h3><p>Drumcode LTD · October 2026 · 2 tracks</p><a href="https://www.beatport.com/release/converge/7495228" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/we-are-free/20740894" target="_blank" rel="noopener" style="background:url(images/release2.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">We Are Free</a><h3>We Are Free</h3><p>Drumcode · 2025 · 4 tracks</p><a href="https://www.beatport.com/track/we-are-free/20740894" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/nexus/19408371" target="_blank" rel="noopener" style="background:url(release4.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Nexus</a><h3>Nexus</h3><p>Bart Skils × SUDO · Sakura EP · Drumcode · 2024</p><a href="https://www.beatport.com/track/nexus/19408371" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/real-world/19103949" target="_blank" rel="noopener" style="background:url(images/release3.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Real World</a><h3>Real World</h3><p>Drumcode · 2024 · 3 tracks</p><a href="https://www.beatport.com/track/real-world/19103949" target="_blank" rel="noopener">Buy on Beatport</a></div></div>
   </section>
   <section id="assets">
     <h2>Press Assets</h2>
@@ -141,11 +155,11 @@ footer .row a{color:var(--text);border-bottom:1px solid var(--accent)}
   </section>
   <footer id="booking">
     <p class="big">Booking &amp; Inquiries</p>
-    <div class="row"><a id="mail" href="#">Email</a><a href="https://www.instagram.com/sudolive/" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/intl-ja/artist/4bcymNfS8BzQ8XiwkdqCDb" target="_blank" rel="noopener">Spotify</a><a href="https://soundcloud.com/sudoofficial77" target="_blank" rel="noopener">SoundCloud</a><span>Based in Berlin</span></div>
+    <div class="row"><a class="js-mail js-mail-text" href="#">Email</a><a href="https://www.instagram.com/sudolive/" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/intl-ja/artist/4bcymNfS8BzQ8XiwkdqCDb" target="_blank" rel="noopener">Spotify</a><a href="https://soundcloud.com/sudoofficial77" target="_blank" rel="noopener">SoundCloud</a><span>Based in Berlin</span></div>
   </footer>
 </div>
 <script>
-(function(){var a=document.getElementById('mail');if(a){var m='indigoisao'+'@'+'gmail.com';a.href='mailto:'+m;a.textContent=m;}})();
+(function(){var m='indigoisao'+'@'+'gmail.com';document.querySelectorAll('.js-mail').forEach(function(a){a.href='mailto:'+m;});document.querySelectorAll('.js-mail-text').forEach(function(a){a.textContent=m;});})();
 </script>
 </body>
 </html>
