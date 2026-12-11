@@ -121,6 +121,23 @@ h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--accent)}
 .hl .sm li{font-size:15px;padding:6px 0}
 .hl .sm em{font-size:11px}
 @media (max-width:720px){.hl{grid-template-columns:1fr;gap:28px}.hl .sm{columns:2;column-gap:16px}.hl .sm li{font-size:14px}}
+#highlights{padding-top:48px}
+#video{padding-top:56px}
+.hl{grid-template-columns:230px 1fr;gap:32px}
+.hl h3{margin-bottom:12px}
+.hl .big{display:flex;flex-wrap:wrap;gap:2px 14px}
+.hl .big li{font-size:17px;line-height:1.35;margin:0}
+.hl .sm{columns:4;column-gap:20px}
+.hl .sm li{font-size:14px;padding:5px 0}
+@media (max-width:720px){.hl{grid-template-columns:1fr;gap:22px}.hl .big li{font-size:16px}.hl .sm{columns:2;column-gap:16px}.hl .sm li{font-size:13px}}
+.feat{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:32px;align-items:center;margin-bottom:36px;padding:24px;background:var(--surface);border:1px solid var(--line)}
+.fcover{position:relative;display:grid;place-items:center;aspect-ratio:1;border:1px solid var(--line);background:linear-gradient(135deg,#1d1d20,#0b0b0c);overflow:hidden}
+.fcover span{padding:12px;text-align:center;font-weight:800;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:#6f6f6c}
+.fcover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.badge{display:inline-block;margin:0 0 14px;padding:6px 12px;background:var(--accent);color:#0a0a0b;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+.ftext h3{margin:0 0 6px;font-size:clamp(28px,4.4vw,44px);font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:1}
+.fmeta{margin:0 0 22px;color:var(--muted);font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+@media (max-width:720px){.feat{grid-template-columns:1fr;gap:20px;padding:18px}}
 </style>
 </head>
 <body>
@@ -141,7 +158,7 @@ h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--accent)}
   </header>
   <div class="stats">
     <div class="stat"><b>#1 Beatport</b><span>Peak Time Techno · Trance (Main) · 2024</span></div>
-    <div class="stat"><b>Drumcode</b><span>Label releases</span></div>
+    <div class="stat"><b>Drumcode · Cocoon</b><span>Label releases</span></div>
     <div class="stat"><b>2.7M</b><span>Spotify streams</span></div>
     <div class="stat"><b>KitKat Club · Der Weiße Hase</b><span>Resident DJ</span></div>
   </div>
@@ -156,10 +173,9 @@ h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--accent)}
     </div>
   </section>
   <section id="highlights">
-    <h2>Highlights</h2>
     <div class="hl">
       <div><h3>Supported by</h3><ul class="big"><li>Carl Cox</li><li>Adam Beyer</li><li>Sven Väth</li><li>Richie Hawtin</li><li>Laurent Garnier</li></ul></div>
-      <div><h3>Played at</h3><ul class="sm"><li>Fairground Festival</li><li>Bootshaus<em title="Germany">DE</em></li><li>Cacao Beach<em title="Bulgaria">BG</em></li><li>Melkweg<em title="Netherlands">NL</em></li><li>Barcelona City Hall<em title="Spain">ES</em></li><li>Barn<em title="Italy">IT</em></li><li>Sisyphos<em title="Germany">DE</em></li><li>Die Rakete<em title="Germany">DE</em></li><li>Alter Cafe<em title="France">FR</em></li><li>Las Dalias<em title="Spain">ES</em></li><li>KUGL<em title="Switzerland">CH</em></li><li>New Guernica<em title="Australia">AU</em></li><li>Kitty SU<em title="India">IN</em></li><li>Antik<em title="Costa Rica">CR</em></li><li>Siena 2.0<em title="Russia">RU</em></li><li>Oasis Beach<em title="Greece">GR</em></li><li>Sass<em title="Austria">AT</em></li><li>Pumpehuset<em title="Denmark">DK</em></li><li>Bunker91<em title="Romania">RO</em></li><li>Minus Eden<em title="North Macedonia">MK</em></li><li>Volume<em title="South Korea">KR</em></li><li>Womb<em title="Japan">JP</em></li></ul></div>
+      <div><h3>Played at</h3><ul class="sm"><li>Fairground Festival<em title="Germany">DE</em></li><li>Bootshaus<em title="Germany">DE</em></li><li>Cacao Beach<em title="Bulgaria">BG</em></li><li>Melkweg<em title="Netherlands">NL</em></li><li>Barcelona City Hall<em title="Spain">ES</em></li><li>Die Rakete<em title="Germany">DE</em></li><li>Barn<em title="Italy">IT</em></li><li>Sisyphos<em title="Germany">DE</em></li><li>Alter Cafe<em title="France">FR</em></li><li>Las Dalias<em title="Spain">ES</em></li><li>KUGL<em title="Switzerland">CH</em></li><li>New Guernica<em title="Australia">AU</em></li><li>Kitty SU<em title="India">IN</em></li><li>Antik<em title="Costa Rica">CR</em></li><li>Siena 2.0<em title="Russia">RU</em></li><li>Oasis Beach<em title="Greece">GR</em></li><li>Sass<em title="Austria">AT</em></li><li>Pumpehuset<em title="Denmark">DK</em></li><li>Bunker91<em title="Romania">RO</em></li><li>Minus Eden<em title="North Macedonia">MK</em></li><li>Sunderklub<em title="Hungary">HU</em></li><li>Volume<em title="South Korea">KR</em></li><li>Womb<em title="Japan">JP</em></li></ul></div>
     </div>
   </section>
   <section id="video">
@@ -173,7 +189,8 @@ h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--accent)}
   </section>
   <section id="releases">
     <h2>Selected Releases</h2>
-    <div class="grid3 rel"><div><a class="cover" href="https://www.beatport.com/release/converge/7495228" target="_blank" rel="noopener" style="background:url(images/release1.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Converge EP</a><h3>Converge EP</h3><p>Drumcode LTD · October 2026 · 2 tracks</p><a href="https://www.beatport.com/release/converge/7495228" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/we-are-free/20740894" target="_blank" rel="noopener" style="background:url(images/release2.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">We Are Free</a><h3>We Are Free</h3><p>Drumcode · 2025 · 4 tracks</p><a href="https://www.beatport.com/track/we-are-free/20740894" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/nexus/19408371" target="_blank" rel="noopener" style="background:url(release4.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Nexus</a><h3>Nexus</h3><p>Bart Skils × SUDO · Sakura EP · Drumcode · 2024</p><a href="https://www.beatport.com/track/nexus/19408371" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/real-world/19103949" target="_blank" rel="noopener" style="background:url(images/release3.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Real World</a><h3>Real World</h3><p>Drumcode · 2024 · 3 tracks</p><a href="https://www.beatport.com/track/real-world/19103949" target="_blank" rel="noopener">Buy on Beatport</a></div></div>
+    <div class="feat"><a class="fcover" href="https://www.beatport.com/track/no-silence/31543829" target="_blank" rel="noopener"><span>No Silence</span><img src="release5.jpg" alt="A-Sides Vol. 15 cover art" onerror="this.style.display='none'"></a><div class="ftext"><p class="badge">Out 18 December 2026</p><h3>No Silence</h3><p class="fmeta">A-Sides Vol. 15 · Drumcode</p><a class="btn pri" href="https://www.beatport.com/track/no-silence/31543829" target="_blank" rel="noopener">Buy on Beatport</a></div></div>
+    <div class="grid3 rel"><div><a class="cover" href="https://www.beatport.com/release/converge/7495228" target="_blank" rel="noopener" style="background:url(images/release1.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Converge EP</a><h3>Converge EP</h3><p>Drumcode LTD · October 2026 · 2 tracks</p><a href="https://www.beatport.com/release/converge/7495228" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/release/we-are-free/5170781" target="_blank" rel="noopener" style="background:url(images/release2.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">We Are Free</a><h3>We Are Free</h3><p>Drumcode · 2025 · 4 tracks</p><a href="https://www.beatport.com/release/we-are-free/5170781" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/track/nexus/19408371" target="_blank" rel="noopener" style="background:url(release4.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Nexus</a><h3>Nexus</h3><p>Bart Skils × SUDO · Sakura EP · Drumcode · 2024</p><a href="https://www.beatport.com/track/nexus/19408371" target="_blank" rel="noopener">Buy on Beatport</a></div><div><a class="cover" href="https://www.beatport.com/release/real-world/4594241" target="_blank" rel="noopener" style="background:url(images/release3.jpg) center/cover no-repeat,linear-gradient(135deg,#1d1d20,#0b0b0c)">Real World</a><h3>Real World</h3><p>Drumcode · 2024 · 3 tracks</p><a href="https://www.beatport.com/release/real-world/4594241" target="_blank" rel="noopener">Buy on Beatport</a></div></div>
   </section>
   <section id="press">
     <h2>Interviews &amp; Features</h2>
@@ -189,7 +206,7 @@ h2::before{content:"";flex:none;width:10px;height:.9em;background:var(--accent)}
   </section>
   <footer id="booking">
     <p class="big">Booking &amp; Inquiries</p>
-    <div class="row"><a class="js-mail js-mail-text" href="#">Email</a><a href="https://www.instagram.com/sudolive/" target="_blank" rel="noopener">Instagram</a><a href="https://open.spotify.com/intl-ja/artist/4bcymNfS8BzQ8XiwkdqCDb" target="_blank" rel="noopener">Spotify</a><a href="https://soundcloud.com/sudoofficial77" target="_blank" rel="noopener">SoundCloud</a><span>Based in Berlin</span></div>
+    <div class="row"><a class="js-mail js-mail-text" href="#">Email</a></div>
   </footer>
 </div>
 <script>
